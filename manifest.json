@@ -1,0 +1,29 @@
+{
+  "slug": "shopee-br-ads-to-margin-breakeven-automator",
+  "name": "Shopee BR Ads-to-Margin Breakeven Automator",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Marketing & Inventory Sync",
+  "pitch_summary": "Automatically pauses Shopee Ads campaigns when real-time ROAS drops below the dynamic breakeven point calculated after 20% commissions and fixed fees, or when kit-component stock is critically low.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_dynamic_breakeven_roas",
+    "sync_ads_status_to_stock",
+    "audit_ads_spend_vs_payout"
+  ],
+  "sample_payload": {
+    "item_id": 987654321,
+    "cost_of_goods_brl": 45.5,
+    "selling_price_brl": 120.0,
+    "is_free_shipping_program": true,
+    "fixed_fee_per_item": 4.0,
+    "current_ads_roas": 3.1,
+    "inventory_buffer_limit": 10
+  },
+  "scopes": [
+    "item",
+    "marketing",
+    "order",
+    "finance"
+  ],
+  "payment_url": "https://buy.stripe.com/aFaaEZcwp09IggI5bZ9MZ1B"
+}
